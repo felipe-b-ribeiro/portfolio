@@ -1,0 +1,21 @@
+{
+    "metadata": {
+        "title": "Portafolio - Felipe Bitencourt Ribeiro",
+        "description": "Portafolio de Desarrollador Fullstack"
+    },
+    "routes": {
+        "home": "/",
+        "projects": "mi-proyectos",
+        "about": "sobre-mi",
+        "leetcode": "leet-code"
+    },
+    "meImg": {
+        "alt": "Imagen de Felipe Bitencourt Ribeiro"
+    },
+    "pillMenu": {
+        "title": "Mi portafolio"
+    },
+    "centerMenu": {
+        "itens": ["ver mis proyectos", "sobre mi", "leet code"]
+    }
+}

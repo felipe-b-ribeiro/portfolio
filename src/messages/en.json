@@ -1,0 +1,21 @@
+{
+    "metadata": {
+        "title": "Portfolio - Felipe Bitencourt Ribeiro",
+        "description": "Full-Stack Developer portfolio"
+    },
+    "routes": {
+        "home": "/",
+        "projects": "my-projects",
+        "about": "about-me",
+        "leetcode": "leet-code"
+    },
+    "meImg": {
+        "alt": "Image of Felipe Bitencourt Ribeiro"
+    },
+    "pillMenu": {
+        "title": "My Portfolio"
+    },
+    "centerMenu": {
+        "itens": ["see my projects", "about me", "leet code"]
+    }
+}
