@@ -61,9 +61,6 @@ export default async function LocaleLayout({
                 mouseInteraction
                 mouseStrength={0.4}
                 mouseRadius={2}
-                color1="#10B981"
-                color2="#43ff27"
-                color3="#27412f"
             />
           <PillMenu locale={locale} />
           {children}

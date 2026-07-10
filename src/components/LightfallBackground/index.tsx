@@ -1,12 +1,38 @@
 'use client';
 
 import { Mesh, Program, Renderer, Triangle } from 'ogl';
+import type React from 'react';
 import { useEffect, useRef } from 'react';
-import styles from './Lightfall.module.css';
+import styles from "./Lightfall.module.css";
+
+export type LightfallProps = {
+  className?: string;
+  dpr?: number;
+  paused?: boolean;
+  colors?: string[];
+  backgroundColor?: string;
+  speed?: number;
+  streakCount?: number;
+  streakWidth?: number;
+  streakLength?: number;
+  glow?: number;
+  density?: number;
+  twinkle?: number;
+  zoom?: number;
+  backgroundGlow?: number;
+  opacity?: number;
+  mouseInteraction?: boolean;
+  mouseStrength?: number;
+  mouseRadius?: number;
+  mouseDampening?: number;
+  mixBlendMode?: string;
+}
+
+type RGB = [number, number, number];
 
 const MAX_COLORS = 8;
 
-const hexToRGB = hex => {
+const hexToRGB = (hex: string): RGB => {
   const c = hex.replace('#', '').padEnd(6, '0');
   const r = parseInt(c.slice(0, 2), 16) / 255;
   const g = parseInt(c.slice(2, 4), 16) / 255;
@@ -14,12 +40,12 @@ const hexToRGB = hex => {
   return [r, g, b];
 };
 
-const prepColors = input => {
-  const base = (input?.length ? input : ["#0e740e", "#43ff27", "#0f8b34"]).slice(0, MAX_COLORS);
+const prepColors = (input?: string[]) => {
+  const base = (input && input.length ? input : ['#A6C8FF', '#5227FF', '#FF9FFC']).slice(0, MAX_COLORS);
   const count = base.length;
-  const arr = [];
+  const arr: RGB[] = [];
   for (let i = 0; i < MAX_COLORS; i++) arr.push(hexToRGB(base[Math.min(i, base.length - 1)]));
-  const avg = [0, 0, 0];
+  const avg: RGB = [0, 0, 0];
   for (let i = 0; i < count; i++) {
     avg[0] += arr[i][0];
     avg[1] += arr[i][1];
@@ -168,7 +194,7 @@ void main() {
 }
 `;
 
-const Lightfall = ({
+const Lightfall: React.FC<LightfallProps> = ({
   className,
   dpr,
   paused = false,
@@ -190,13 +216,13 @@ const Lightfall = ({
   mouseDampening = 0.15,
   mixBlendMode
 }) => {
-  const containerRef = useRef(null);
-  const rafRef = useRef(null);
-  const programRef = useRef(null);
-  const meshRef = useRef(null);
-  const geometryRef = useRef(null);
-  const rendererRef = useRef(null);
-  const mouseTargetRef = useRef([0, 0]);
+  const containerRef = useRef<HTMLDivElement | null>(null);
+  const rafRef = useRef<number | null>(null);
+  const programRef = useRef<Program | null>(null);
+  const meshRef = useRef<Mesh | null>(null);
+  const geometryRef = useRef<Triangle | null>(null);
+  const rendererRef = useRef<Renderer | null>(null);
+  const mouseTargetRef = useRef<[number, number]>([0, 0]);
   const lastTimeRef = useRef(0);
 
   useEffect(() => {
@@ -210,7 +236,7 @@ const Lightfall = ({
     });
     rendererRef.current = renderer;
     const gl = renderer.gl;
-    const canvas = gl.canvas;
+    const canvas = gl.canvas as HTMLCanvasElement;
 
     canvas.style.width = '100%';
     canvas.style.height = '100%';
@@ -267,7 +293,7 @@ const Lightfall = ({
     const ro = new ResizeObserver(resize);
     ro.observe(container);
 
-    const onPointerMove = e => {
+    const onPointerMove = (e: PointerEvent) => {
       const rect = canvas.getBoundingClientRect();
       const scale = renderer.dpr || 1;
       const x = (e.clientX - rect.left) * scale;
@@ -281,7 +307,7 @@ const Lightfall = ({
       canvas.addEventListener('pointermove', onPointerMove);
     }
 
-    const loop = t => {
+    const loop = (t: number) => {
       rafRef.current = requestAnimationFrame(loop);
       uniforms.iTime.value = t * 0.001;
       if (mouseDampening > 0) {
@@ -292,7 +318,7 @@ const Lightfall = ({
         let factor = 1 - Math.exp(-dt / tau);
         if (factor > 1) factor = 1;
         const target = mouseTargetRef.current;
-        const cur = uniforms.iMouse.value;
+        const cur = uniforms.iMouse.value as number[];
         cur[0] += (target[0] - cur[0]) * factor;
         cur[1] += (target[1] - cur[1]) * factor;
       } else {
@@ -315,9 +341,10 @@ const Lightfall = ({
       if (canvas.parentElement === container) {
         container.removeChild(canvas);
       }
-      const callIfFn = (obj, key) => {
-        if (obj && typeof obj[key] === 'function') {
-          obj[key].call(obj);
+      const callIfFn = (obj: unknown, key: string) => {
+        const fn = obj && (obj as Record<string, unknown>)[key];
+        if (typeof fn === 'function') {
+          (fn as () => void).call(obj);
         }
       };
       callIfFn(programRef.current, 'remove');
@@ -353,9 +380,9 @@ const Lightfall = ({
   return (
     <div
       ref={containerRef}
-      className={`${styles.lightfallContainer} ${className ?? ''}`}
+      className={`lightfall-container ${styles.lightfallContainer} ${className ?? ''}`}
       style={{
-        ...(mixBlendMode && { mixBlendMode })
+        ...(mixBlendMode && { mixBlendMode: mixBlendMode as React.CSSProperties['mixBlendMode'] })
       }}
     />
   );

@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-, "src/components/LightfallBackground/index.jsx"  ],
+, "src/components/LightfallBackground/index.tsx"  ],
   "exclude": ["node_modules"]
 }
