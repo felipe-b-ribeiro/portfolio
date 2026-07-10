@@ -22,15 +22,13 @@ export const SC_CenterMenu = styled.article`
     box-shadow: 0px 0px 10px 0px rgba(255,255,255,255.75);
     height: fit-content;
 
-    > button {
-        background-color: transparent;
-        border: none;
+    > a {
         outline: none;
+        text-decoration: none;
         color: #29B50D;
         font-family: var(--font-inconsolata), monospace;
         font-size: clamp(20px, 2vw + 4px, 33px);
         text-align: left;
-        cursor: pointer;
         padding: 0;
         transition: all 0.2s ease-in-out;
         &:focus {

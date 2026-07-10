@@ -6,8 +6,7 @@
     "routes": {
         "home": "/",
         "projects": "meus-projetos",
-        "about": "sobre-mim",
-        "leetcode": "leet-code"
+        "about": "sobre-mim"
     },
     "meImg": {
         "alt": "Imagem de Felipe Bitencourt Ribeiro"
@@ -16,6 +15,73 @@
         "title": "Meu Portfólio"
     },
     "centerMenu": {
-        "itens": ["ver meus projetos", "sobre mim", "leet code"]
+        "itens": ["ver meus projetos", "sobre mim"]
+    },
+    "aboutMe": {
+        "title": "sobre mim",
+        "paragraphs": [
+            "Desenvolvedor Full-Stack com foco em React, Next.js, Node.js, Express e PostgreSQL. Vivência prática no desenvolvimento de aplicações web completas, APIs REST e modelagem de banco de dados. Possuo inglês C1 certificado e medalha de bronze na Olimpíada Brasileira de Matemática das Escolas Públicas - OBMEP, refletindo forte raciocínio lógico e capacidade analítica.",
+            "Backend: Node.js com Express, TypeScript, Criação e manutenção de APIs REST, Integração entre serviços, Multer para manejo de arquivos.",
+            "Frontend: React.js, Next.js, JavaScript (ES6+), Noções e estudos básicos de Three.js, Styled-Components, Tailwind e CSS Modules.",
+            "Bancos de Dados & Cloud: PostgreSQL (projeto prático), Conhecimentos intermediários de SQL e modelagem, Conhecimentos básicos de AWS, Estudos em Docker e infraestrutura.",
+            "Arquitetura & Versionamento: Boas práticas de desenvolvimento, Código limpo e componentização, Validação de funcionalidades, Git / GitHub"
+        ]
+    },
+    "projects": {
+        "title": "meus projetos",
+        "1": {
+            "title": "scritus - a rede social literária",
+            "bulletPoints": [
+                "mvp full-stack feito como trabalho de conclusão do curso técnico em informática;",
+                "aprendi a stack pern do absoluto zero, com react, styled components, node.js, express e postgresql;",
+                "atuei como desenvolvedor solo da aplicação, responsável pela arquitetura, frontend, backend, apis e banco de dados;",
+                "prototipei 17 telas com figma, focadas em ui/ux, desenvolvendo as mesmas com react e styled components;",
+                "desenvolvi e consumi 22 endpoints da api rest com node.js e express;",
+                "modelei e construí o banco de dados com postgresql, com 12 tabelas, 10 índices e 1 trigger;",
+                "apliquei dry e kiss, focando em manutenibilidade e estrutura de pastas;",
+                "projeto em desenvolvimento contínuo, com novas funcionalidades e evolução da arquitetura;"
+            ]
+        },
+        "2": {
+           "title": "next movie - buscar filmes",
+           "bulletPoints": [
+                "projeto de estudo, interface com filmes usando a api externa do the movie database;",
+                "usei o projeto para aprofundar conhecimentos em next.js, typescript, react e styled components;",
+                "aprendi a lidar com apis externas e aprimorei minha capacidade de lidar com estados e tratamento de erros;",
+                "otimizei imagens com next image e cache nativo do next.js;",
+                "usei o embedded do youtube para reproduzir os trailers dos filmes;",
+                "desenvolvi um carrossel fluido interativo, com scroll e drag and swipe;"
+           ]
+        },
+        "3": {
+            "title": "meal finder - encontrar refeições",
+            "bulletPoints": [
+                "projeto de estudo, um visualizador de receitas totalmente customizável, com cores e formatos personalizados, feito com react e styled components;",
+                "aproveitei o projeto para melhorar meu entendimento de context api, consumindo contextos globais como cor e formatos;",
+                "consumi dados externos da the meal database api de refeições;",
+                "implementei busca e filtros por categoria;",
+                "utilizei a speech synthesis utterance, nativa do navegador, para reproduzir os nomes das receitas em áudio;",
+                "fiz uma ui responsiva e amigável focada em ux, permitindo encontrar as receitas com busca automática no google com um clique."
+            ]
+        },
+        "4": {
+            "title": "solução para hackathon - big data",
+            "bulletPoints": [
+                "junto de 2 colegas, montei um algoritmo de forecast com python para o hackathon da big data;",
+                "aprendemos do zero as bibliotecas pandas, numpy, multiprocessing e prophet;",
+                "alcançamos a 63ª colocação dentre 136 equipes participantes, um bom resultado para quem aprendeu do zero as ferramentas;",
+                "o código lê mais de 600000 linhas de dados de vendas em 2022 para prever as vendas de janeiro de 2023 da empresa;",
+                "rodamos nas vCPUs do kaggle, otimizando a performance com heurísticas, simplificações e processamento multi-thread."
+            ]
+        },
+        "5": {
+            "title": "clone do reddit - feed",
+            "bulletPoints": [
+                "reproduzi de forma idêntica o feed do reddit, com typescript, react e styled components;",
+                "desenvolvi uma nova feature de tema dark e light, com o uso de context api;",
+                "foi um bom projeto para aprender a desenvolver layouts fidedignos e pixel-perfect;",
+                "mostra minha habilidade de replicar o layout de um site real de forma idêntica;"
+            ]
+        }
     }
 }

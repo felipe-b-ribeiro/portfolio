@@ -1,12 +1,5 @@
-import styled, { keyframes } from "styled-components";
-
-const pulseAnimation = keyframes`
-    0% {opacity: 0;}
-    49% {opacity: 0;}
-    50% {opacity: 1;}
-    99% {opacity: 1;}
-    100% {opacity: 0;}
-`
+import styled from "styled-components";
+import { terminalAnimation } from "../animations";
 
 export const SC_PillMenu = styled.nav`
     display: flex;
@@ -15,7 +8,7 @@ export const SC_PillMenu = styled.nav`
     border-radius: 999px;
     position: fixed;
     background-color: black;
-    padding: 0px 20px;
+    padding: 5px 20px;
     top: 15px;
     left: 50%;
     transform: translateX(-50%);
@@ -26,10 +19,10 @@ export const SC_PillMenu = styled.nav`
     @media (max-width: 1024px) {min-width: 80%}
 
     > * {color: #29B50D;}
-    > h1 {
-        font-size: clamp(13px, 2vw + 4px, 23px);
+    & h1 {
+        font-size: clamp(13px, 2.5vw + 4px, 23px);
         text-wrap: nowrap;
-        > b {animation: ${pulseAnimation} 1s ease-in-out infinite;}
+        > b {animation: ${terminalAnimation} 1s ease-in-out infinite;}
     }
     > span {
         display: inline-flex;

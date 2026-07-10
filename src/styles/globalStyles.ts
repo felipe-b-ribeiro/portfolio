@@ -1,12 +1,21 @@
 import { createGlobalStyle } from "styled-components";
 
 const GlobalStyles = createGlobalStyle`
-    html, body {
+    
+    * {
         margin: 0;
         padding: 0;
-        font-family: 'Inconsolata', monospace;
-        max-height: 100dvh;
+        box-sizing: border-box;
     }
+
+    html, body {
+        font-family: 'Inconsolata', monospace;
+        min-height: 100dvh;
+        min-width: 100dvw;
+        overflow: hidden;
+    }
+    
+    a {text-decoration: none;}
 `;
 
 export default GlobalStyles;

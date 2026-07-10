@@ -1,6 +1,6 @@
 import { getDictionary } from '@/lib/dictionaries';
+import { FaGithub, FaLinkedinIn } from "react-icons/fa";
 import { SiLeetcode } from "react-icons/si";
-import { FaLinkedinIn, FaGithub } from "react-icons/fa";
 import { SC_PillMenu } from "./styles";
 
 const Index = async ({locale}: {locale: string}) => {

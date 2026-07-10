@@ -6,8 +6,7 @@
     "routes": {
         "home": "/",
         "projects": "my-projects",
-        "about": "about-me",
-        "leetcode": "leet-code"
+        "about": "about-me"
     },
     "meImg": {
         "alt": "Image of Felipe Bitencourt Ribeiro"
@@ -16,6 +15,73 @@
         "title": "My Portfolio"
     },
     "centerMenu": {
-        "itens": ["see my projects", "about me", "leet code"]
+        "itens": ["see my projects", "about me"]
+    },
+    "aboutMe": {
+        "title": "about me",
+        "paragraphs": [
+        "Full-Stack Developer focused on React, Next.js, Node.js, Express, and PostgreSQL. Hands-on experience building complete web applications, REST APIs, and designing relational databases. I hold a C1 English certification and a Bronze Medal in the Brazilian Public Schools Mathematics Olympiad (OBMEP), demonstrating strong logical reasoning and analytical skills.",
+        "Backend: Node.js with Express, TypeScript, REST API development and maintenance, service integration, and file handling with Multer.",
+        "Frontend: React.js, Next.js, JavaScript (ES6+), basic knowledge and ongoing studies in Three.js, Styled-Components, Tailwind CSS, and CSS Modules.",
+        "Databases & Cloud: PostgreSQL (practical project), intermediate knowledge of SQL and database modeling, basic knowledge of AWS, and ongoing studies in Docker and infrastructure.",
+        "Architecture & Version Control: development best practices, clean code and component-based architecture, functionality validation, Git, and GitHub."
+        ]
+    },
+    "projects": {
+        "title": "my projects",
+        "1": {
+            "title": "Scritus - the literary social network",
+            "bulletPoints": [
+                "Full-stack MVP developed as the final project for my Technical Degree in Information Technology;",
+                "learned the PERN stack from scratch, including React, Styled Components, Node.js, Express, and PostgreSQL;",
+                "worked as the sole developer, responsible for the application's architecture, frontend, backend, APIs, and database;",
+                "designed 17 UI/UX-focused screens in Figma and implemented them using React and Styled Components;",
+                "developed and consumed 22 REST API endpoints with Node.js and Express;",
+                "designed and built the PostgreSQL database with 12 tables, 10 indexes, and 1 trigger;",
+                "applied DRY and KISS principles, focusing on maintainability and a well-organized project structure;",
+                "project under continuous development, with new features and ongoing architectural improvements;"
+            ]
+        },
+        "2": {
+            "title": "Next Movie - movie search",
+            "bulletPoints": [
+                "study project featuring a movie browsing interface powered by The Movie Database API;",
+                "used the project to deepen my knowledge of Next.js, TypeScript, React, and Styled Components;",
+                "learned how to work with external APIs while improving state management and error handling skills;",
+                "optimized image loading with Next Image and Next.js built-in caching;",
+                "embedded YouTube trailers directly into the application;",
+                "developed a smooth interactive carousel with scrolling, drag, and swipe support;"
+            ]
+        },
+        "3": {
+            "title": "Meal Finder - recipe finder",
+            "bulletPoints": [
+                "study project: a fully customizable recipe browser with personalized colors and layouts, built with React and Styled Components;",
+                "used the project to strengthen my understanding of the Context API by managing global theme and layout settings;",
+                "consumed external data from The Meal Database API;",
+                "implemented search functionality and category filters;",
+                "used the browser's native Speech Synthesis Utterance API to read recipe names aloud;",
+                "built a responsive, user-friendly interface focused on user experience, allowing one-click Google searches for recipes;"
+            ]
+        },
+        "4": {
+            "title": "Big Data Hackathon solution",
+            "bulletPoints": [
+                "worked with two teammates to build a sales forecasting algorithm in Python for a Big Data hackathon;",
+                "learned Pandas, NumPy, Multiprocessing, and Prophet from scratch during the competition;",
+                "achieved 63rd place out of 136 participating teams, despite learning all the technologies from scratch;",
+                "the algorithm processes over 600,000 sales records from 2022 to forecast the company's sales for January 2023;",
+                "ran the solution on Kaggle vCPUs, optimizing performance through heuristics, simplifications, and multithreaded processing;"
+            ]
+        },
+        "5": {
+            "title": "Reddit feed clone",
+            "bulletPoints": [
+                "faithfully recreated Reddit's feed using TypeScript, React, and Styled Components;",
+                "implemented both dark and light themes using the Context API;",
+                "served as a valuable project for learning how to build pixel-perfect interfaces;",
+                "demonstrates my ability to accurately replicate the layout of a real-world website;"
+            ]
+        }
     }
 }

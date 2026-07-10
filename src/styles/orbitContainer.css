@@ -1,0 +1,7 @@
+.orbitContainer {
+    position: absolute;
+    z-index: -1;
+    right: -130vh;
+    bottom: -71vh;
+    transform: translateX(-50%);
+}

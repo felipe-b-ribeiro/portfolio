@@ -1,6 +1,7 @@
-import ProjectsPage from "@/components/ProjectsPage";
-import { getDictionary } from "@/lib/dictionaries";
 import { notFound } from "next/navigation";
+import { getDictionary } from "@/lib/dictionaries";
+import ProjectsPage from "@/components/ProjectsPage";
+import AboutMePage from "@/components/AboutMePage";
 
 const routeMap: Record<string, string> = {
   'sobre-mim': 'about',
@@ -9,10 +10,9 @@ const routeMap: Record<string, string> = {
   'meus-projetos': 'projects',
   'mi-proyectos': 'projects',
   'my-projects': 'projects',
-  'leet-code': 'leetcode'
 };
 
-const Page = async ({params}: {params: {locale: string, slug: string[]}}) => {
+const Page = async ({params}: {params: Promise<{locale: string, slug: string[]}>}) => {
 
   const {locale, slug} = await params;
 
@@ -21,13 +21,10 @@ const Page = async ({params}: {params: {locale: string, slug: string[]}}) => {
   const dict = await getDictionary(locale);
   if (!dict) notFound();
   const routeKey = routeMap[slugPath];
-
-  return (
-    <main>
-      {routeKey === "projects" && <ProjectsPage dict={dict}/>}
-      {notFound()}
-    </main>
-  )
+  
+  if (routeKey === "projects") return <main><ProjectsPage dict={dict}/></main>;
+  if (routeKey === "about") return <main><AboutMePage dict={dict}/></main>;
+  return notFound();
 }
 
 export default Page;

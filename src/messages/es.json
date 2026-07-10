@@ -6,8 +6,7 @@
     "routes": {
         "home": "/",
         "projects": "mi-proyectos",
-        "about": "sobre-mi",
-        "leetcode": "leet-code"
+        "about": "sobre-mi"
     },
     "meImg": {
         "alt": "Imagen de Felipe Bitencourt Ribeiro"
@@ -16,6 +15,73 @@
         "title": "Mi portafolio"
     },
     "centerMenu": {
-        "itens": ["ver mis proyectos", "sobre mi", "leet code"]
+        "itens": ["ver mis proyectos", "sobre mi"]
+    },
+    "aboutMe": {
+        "title": "sobre mí",
+        "paragraphs": [
+        "Desarrollador Full-Stack con enfoque en React, Next.js, Node.js, Express y PostgreSQL. Experiencia práctica en el desarrollo de aplicaciones web completas, APIs REST y modelado de bases de datos. Cuento con un certificado de inglés nivel C1 y una medalla de bronce en la Olimpiada Brasileña de Matemáticas de las Escuelas Públicas (OBMEP), lo que refleja un sólido razonamiento lógico y una gran capacidad analítica.",
+        "Backend: Node.js con Express, TypeScript, creación y mantenimiento de APIs REST, integración entre servicios y manejo de archivos con Multer.",
+        "Frontend: React.js, Next.js, JavaScript (ES6+), conocimientos básicos y estudios de Three.js, Styled-Components, Tailwind CSS y CSS Modules.",
+        "Bases de Datos y Cloud: PostgreSQL (proyecto práctico), conocimientos intermedios de SQL y modelado de bases de datos, conocimientos básicos de AWS y estudios en Docker e infraestructura.",
+        "Arquitectura y Control de Versiones: buenas prácticas de desarrollo, código limpio y componentización, validación de funcionalidades, Git y GitHub."
+        ]
+    },
+    "projects": {
+        "title": "mis proyectos",
+        "1": {
+        "title": "Scritus - la red social literaria",
+        "bulletPoints": [
+            "MVP full-stack desarrollado como proyecto final del curso técnico en informática;",
+            "aprendí la stack PERN desde cero, utilizando React, Styled Components, Node.js, Express y PostgreSQL;",
+            "trabajé como desarrollador único de la aplicación, siendo responsable de la arquitectura, frontend, backend, APIs y base de datos;",
+            "diseñé 17 pantallas en Figma, enfocadas en UI/UX, e implementé cada una con React y Styled Components;",
+            "desarrollé y consumí 22 endpoints de una API REST con Node.js y Express;",
+            "modelé y construí la base de datos con PostgreSQL, compuesta por 12 tablas, 10 índices y 1 trigger;",
+            "apliqué los principios DRY y KISS, priorizando la mantenibilidad y una estructura de carpetas organizada;",
+            "proyecto en desarrollo continuo, con nuevas funcionalidades y evolución constante de la arquitectura;"
+        ]
+        },
+        "2": {
+        "title": "Next Movie - buscar películas",
+        "bulletPoints": [
+            "proyecto de estudio, interfaz de películas utilizando la API externa de The Movie Database;",
+            "utilicé el proyecto para profundizar mis conocimientos en Next.js, TypeScript, React y Styled Components;",
+            "aprendí a trabajar con APIs externas y mejoré mis habilidades en manejo de estados y tratamiento de errores;",
+            "optimicé imágenes utilizando Next Image y el sistema de caché nativo de Next.js;",
+            "utilicé la integración de YouTube para reproducir los tráilers de las películas;",
+            "desarrollé un carrusel interactivo y fluido con desplazamiento, drag y swipe;"
+        ]
+        },
+        "3": {
+        "title": "Meal Finder - encontrar recetas",
+        "bulletPoints": [
+            "proyecto de estudio: un visor de recetas totalmente personalizable, con colores y estilos personalizados, desarrollado con React y Styled Components;",
+            "aproveché el proyecto para mejorar mi comprensión de Context API, consumiendo contextos globales como colores y estilos;",
+            "consumí datos externos de la API The Meal Database;",
+            "implementé búsqueda y filtros por categoría;",
+            "utilicé la API nativa Speech Synthesis Utterance del navegador para reproducir los nombres de las recetas en audio;",
+            "desarrollé una interfaz responsiva y amigable, centrada en la experiencia de usuario, permitiendo buscar automáticamente las recetas en Google con un solo clic;"
+        ]
+        },
+        "4": {
+        "title": "solución para hackathon - big data",
+        "bulletPoints": [
+            "junto con dos compañeros desarrollé un algoritmo de pronóstico (forecast) en Python para un hackathon de Big Data;",
+            "aprendimos desde cero las bibliotecas Pandas, NumPy, Multiprocessing y Prophet;",
+            "obtuvimos el puesto 63 entre 136 equipos participantes, un buen resultado considerando que aprendimos las herramientas desde cero;",
+            "el algoritmo procesa más de 600000 registros de ventas de 2022 para predecir las ventas de enero de 2023 de la empresa;",
+            "ejecutamos la solución en las vCPUs de Kaggle, optimizando el rendimiento mediante heurísticas, simplificaciones y procesamiento multihilo;"
+        ]
+        },
+        "5": {
+        "title": "clon de Reddit - feed",
+        "bulletPoints": [
+            "reproduje fielmente el feed de Reddit utilizando TypeScript, React y Styled Components;",
+            "desarrollé una funcionalidad de tema claro y oscuro utilizando Context API;",
+            "fue un excelente proyecto para aprender a desarrollar interfaces pixel-perfect;",
+            "demuestra mi capacidad para replicar con precisión el diseño de un sitio web real;"
+        ]
+        }
     }
 }

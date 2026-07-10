@@ -15,7 +15,7 @@ const hexToRGB = hex => {
 };
 
 const prepColors = input => {
-  const base = (input?.length ? input : ['#A6C8FF', '#5227FF', '#FF9FFC']).slice(0, MAX_COLORS);
+  const base = (input?.length ? input : ["#0e740e", "#43ff27", "#0f8b34"]).slice(0, MAX_COLORS);
   const count = base.length;
   const arr = [];
   for (let i = 0; i < MAX_COLORS; i++) arr.push(hexToRGB(base[Math.min(i, base.length - 1)]));
